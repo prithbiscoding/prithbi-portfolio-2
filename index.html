@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prithbi | Portfolio</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="#home" class="logo">PRITHBI<span>.</span></a>
+        <i class='bx bx-menu' id="menu-icon"></i>
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <a href="mailto:prithbi015@gmail.com" class="gradient-button">Let's Talk</a>
+    </header>
+
+    <section class="home" id="home">
+        <div class="home-content">
+            <h1>Hi, It's <span>Prithbi</span></h1>
+            <h3><span>CS STUDENT SRM KTR</span></h3>
+            <p>Developer specializing in cybersecurity tooling and predictive analytics. Focused on data-driven architecture and engineering stable software solutions.</p>
+            <div class="social-icons">
+                <a href="https://github.com/prithbiscoding" target="_blank"><i class='bx bxl-github'></i></a>
+                <a href="https://www.linkedin.com/in/prithbi-biswas-029bb4324/" target="_blank"><i class='bx bxl-linkedin'></i></a>
+                <a href="https://instagram.com/still_prithbi" target="_blank"><i class='bx bxl-instagram'></i></a>
+            </div>
+            <div class="button-group">
+                <a href="#projects" class="btn">View Work</a>
+                <a href="#contact" class="btn">Contact</a>
+            </div>
+        </div>
+        <div class="home-image">
+            <img src="profile.jpg" alt="Prithbi Portrait">
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="about-image">
+            <img src="profile.jpg" alt="About Prithbi">
+        </div>
+        <div class="about-content">
+            <h2>About <span>Me</span></h2>
+            <p>Developer specializing in cybersecurity tooling and predictive analytics. Focused on data-driven architecture, my recent portfolio includes a lightweight network packet analyzer built for deep traffic monitoring and a machine learning model optimized for high-accuracy tournament forecasting.</p>
+            <a href="https://github.com/prithbiscoding" target="_blank" class="btn">Explore GitHub</a>
+        </div>
+    </section>
+
+    <section class="skills" id="skills">
+        <h2 class="heading">Core <span>Skills</span></h2>
+        <div class="services-container">
+            <div class="service-box">
+                <div class="service-info">
+                    <i class='bx bx-code-alt'></i>
+                    <h4>Languages</h4>
+                    <p>C++, Python, JavaScript, HTML5, CSS3</p>
+                </div>
+            </div>
+            <div class="service-box">
+                <div class="service-info">
+                    <i class='bx bx-data'></i>
+                    <h4>Databases & Core</h4>
+                    <p>DBMS (Database Management Systems), Operating Systems, Architecture</p>
+                </div>
+            </div>
+            <div class="service-box">
+                <div class="service-info">
+                    <i class='bx bxl-git'></i>
+                    <h4>Frameworks & Tools</h4>
+                    <p>React, Next.js, Tailwind CSS, Git, Linux Environments</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="projects" id="projects">
+        <h2 class="heading">Featured <span>Projects</span></h2>
+        <div class="projects-box">
+            <div class="project-card">
+                <img src="project1.jpg" alt="Deep Packet Analyzer Overview">
+                <h3>Deep-Packet-Analyzer</h3>
+                <p>A lightweight network packet analyzer developed in Python to monitor, capture, and analyze network traffic for educational and cybersecurity purposes.</p>
+                <a href="https://github.com/prithbiscoding/Deep_Packet_Analyzer" target="_blank" class="btn">Review Project</a>
+            </div>
+            <div class="project-card">
+                <i class='bx bx-scatter-chart' style="font-size: 8rem; color: var(--main-color); margin-top: 2rem;"></i>
+                <h3>Predictive ML Forecaster</h3>
+                <p>A machine learning engine optimized for high-accuracy sports and tournament forecasting using predictive data modeling arrays.</p>
+                <a href="https://github.com/prithbiscoding" target="_blank" class="btn">Repo Pipeline</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2 class="heading">Get In <span>Touch</span></h2>
+        <form action="https://formspree.io/f/your_form_id_here" method="POST">
+            <div class="input-box">
+                <input type="text" name="name" placeholder="Full Name" required>
+                <input type="email" name="email" placeholder="Email Address" required>
+            </div>
+            <div class="input-box">
+                <input type="number" name="phone" placeholder="Phone Number">
+                <input type="text" name="subject" placeholder="Subject" required>
+            </div>
+            <textarea name="message" cols="30" rows="10" placeholder="Your Message" required></textarea>
+            <input type="submit" value="Send Message" class="btn">
+        </form>
+    </section>
+
+    <footer class="footer">
+        <div class="social-icons">
+            <a href="https://github.com/prithbiscoding" target="_blank"><i class='bx bxl-github'></i></a>
+            <a href="https://www.linkedin.com/in/prithbi-biswas-029bb4324/" target="_blank"><i class='bx bxl-linkedin'></i></a>
+            <a href="https://instagram.com/still_prithbi" target="_blank"><i class='bx bxl-instagram'></i></a>
+        </div>
+        <ul class="list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+        </ul>
+        <p class="copyright">© 2026 PRITHBI | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
